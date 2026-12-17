@@ -1,0 +1,25 @@
+{
+  "name": "aquacore-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API server for AquaCore Water Purifiers and Annual Maintenance Service (AMS/AMC)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "razorpay": "^2.9.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

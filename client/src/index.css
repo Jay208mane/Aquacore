@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ocean: #0077B6;
+  --color-ocean-hover: #0096C7;
+  --color-cyan-accent: #00B4D8;
+  --color-ocean-soft: #E6F3FA;
+  --color-navy: #0B192C;
+  --color-navy-deep: #07111F;
+  --color-navy-elevated: #10223A;
+  --color-ice: #F4F9FD;
+  --color-ice-deep: #E0F2FE;
+
+  --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: #E2E8F0;
+    background-color: #07111F;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  [id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+@keyframes heroSlowDrift {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+.animate-hero-drift {
+  will-change: transform;
+  animation: heroSlowDrift 20s ease-in-out infinite alternate;
+}
+
+@keyframes marquee-ltr {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-ltr {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-ltr 30s linear infinite;
+}
+
+.animate-marquee-ltr:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-drift,
+  .animate-marquee-ltr {
+    animation: none !important;
+  }
+}

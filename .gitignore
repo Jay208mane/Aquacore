@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+client/.vite/
+
+# Environment variables & secrets
+.env
+**/.env
+*.env.local
+.env.*.local
+
+# Uploaded runtime media
+server/uploads/*
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
